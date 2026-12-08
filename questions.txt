@@ -1,0 +1,133 @@
+# WORD RACE — QUESTION DATABASE
+
+## EASY
+
+1. Name 5 different animals.
+2. What is the opposite of expensive?
+3. What is the past form of go?
+4. Translate: «Я живу в Казахстане».
+5. What is the plural of child?
+6. Name 5 fruits in English.
+7. What is the past form of drink?
+8. What is the opposite of early?
+9. Translate: «У меня есть младший брат».
+10. What is the comparative form of good?
+11. Name 4 things you can find in a kitchen.
+12. What is the past form of eat?
+13. What is the plural of tooth?
+14. Translate: «Я обычно встаю в семь часов».
+15. What is the opposite of strong?
+16. Name 5 colors in English.
+17. What is the plural of mouse?
+18. Translate: «Он ходит в школу каждый день».
+19. Translate: «Сегодня очень холодно».
+20. What is the opposite of difficult?
+21. Name 4 things you can wear.
+22. What is the past form of see?
+23. What is the comparative form of bad?
+24. Translate: «Она любит слушать музыку».
+25. What is the superlative form of big?
+26. Name 5 countries in English.
+27. What is the opposite of clean?
+28. Name 4 seasons of the year.
+29. Translate: «Я не понимаю этот вопрос».
+30. What is the plural of woman?
+
+## MEDIUM
+
+1. What is the past form of bring?
+2. Translate: «Я ещё не видел этот фильм».
+3. Correct the sentence: She don't like coffee.
+4. What is the difference between lend and borrow?
+5. Give 3 synonyms for beautiful.
+6. Correct the sentence: He don't play football.
+7. Translate: «Она работает здесь уже два года».
+8. What is the difference between a few and a little?
+9. What is the opposite of patient?
+10. Make a question using “How often”.
+11. What is the difference between say and tell?
+12. What is the difference between since and for?
+13. Translate: «Мне нужно закончить эту работу до пятницы».
+14. What is the past participle of write?
+15. Correct the sentence: She go to work by bus.
+16. Give 3 synonyms for happy.
+17. What is the past participle of speak?
+18. Translate: «Мы собираемся посетить наших друзей завтра».
+19. What is the difference between much and many?
+20. Make a sentence using “although”.
+21. Make a sentence using “should”.
+22. What is the opposite of polite?
+23. Translate: «Я потерял ключи вчера».
+24. Change to negative: They have finished their homework.
+25. What is the past form of catch?
+26. Give 3 synonyms for fast.
+27. Give 3 words related to travelling.
+28. Correct the sentence: I am agree with you.
+29. Translate: «Он никогда не опаздывает на занятия».
+30. Make a question using “How long”.
+
+## HARD
+
+1. What is the past participle of forget?
+2. Translate: «Если бы у меня было больше времени, я бы путешествовал».
+3. Correct the sentence: She is interesting in learning English.
+4. What is the difference between fun and funny?
+5. Give 3 synonyms for angry.
+6. Correct the sentence: I have never went there.
+7. Translate: «Я привык вставать рано».
+8. What is the difference between make and do?
+9. What is the opposite of ordinary?
+10. Change to passive voice: They clean the room every day.
+11. Translate: «Если бы я знал о встрече, я бы пришёл».
+12. What is the difference between used to and be used to?
+13. Translate: «Несмотря на сильный дождь, мы продолжили идти».
+14. Correct the sentence: She suggested to go to the cinema.
+15. What is the past participle of choose?
+16. Make a sentence using “unless”.
+17. Rewrite using “wish”: I am not very confident.
+18. What is the difference between affect and effect?
+19. Translate: «К тому времени, как мы приехали, фильм уже начался».
+20. Change to reported speech: She said, “I am tired.”
+21. Give 3 synonyms for important.
+22. Correct the sentence: There is too many people here.
+23. Change to passive voice: They will build a new school next year.
+24. What is the difference between despite and although?
+25. Translate: «Он извинился за то, что опоздал».
+26. Make a sentence using “would rather”.
+27. What is the past participle of steal?
+28. What is the difference between who and which?
+29. Change to passive voice: Someone stole my bicycle.
+30. Explain the meaning of “to run out of something”.
+
+## EXPERT
+
+1. What does “confident” mean?
+2. What is the past participle of steal?
+3. Translate: «На твоём месте я бы извинился».
+4. Translate: «Несмотря на дождь, мы пошли гулять».
+5. What is the difference between job and work?
+6. Correct the sentence: She has went home.
+7. Give a synonym for necessary.
+8. Correct the sentence: I wish I have more free time.
+9. What does “give up” mean?
+10. Change to reported speech: He said, “I am busy.”
+11. What is the difference between economic and economical?
+12. Rewrite using inversion (“Hardly”): I had hardly arrived when the phone rang.
+13. Translate: «Если бы я знал об этом раньше, я бы поступил иначе».
+14. Explain the meaning of “to take something for granted”.
+15. Correct the sentence: Despite of the weather, we went outside.
+16. What is the difference between “few” and “a few”?
+17. What is the difference between imply and infer?
+18. Translate: «Чем больше ты практикуешься, тем лучше у тебя получается».
+19. Rewrite using “wish”: I don't have enough money.
+20. What does “to come up with an idea” mean?
+21. Correct the sentence: If you would have asked me, I would have helped you.
+22. What is the difference between sensible and sensitive?
+23. Correct the sentence: He asked me where was I going.
+24. Translate: «Ему удалось решить проблему, несмотря на все трудности».
+25. What does “to look down on someone” mean?
+26. Rewrite using inversion (“Not only”): She not only finished the project, but also presented it.
+27. Change to passive voice: They believe that the company is successful.
+28. Explain the difference between “must have done” and “should have done”.
+29. Translate: «Я бы предпочёл, чтобы ты сказал мне правду».
+30. What does the expression “the last straw” mean?

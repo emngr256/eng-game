@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Word Race — Question Cards</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <div class="brand">WORD RACE</div>
+      <div id="remaining-badge" class="remaining-badge">120 left</div>
+    </header>
+
+    <div class="filter-bar" role="group" aria-label="Filter by difficulty">
+      <button type="button" class="filter-btn active" data-filter="all">All</button>
+      <button type="button" class="filter-btn filter-easy" data-filter="easy">Easy (+0)</button>
+      <button type="button" class="filter-btn filter-medium" data-filter="medium">Medium (+1)</button>
+      <button type="button" class="filter-btn filter-hard" data-filter="hard">Hard (+2)</button>
+      <button type="button" class="filter-btn filter-expert" data-filter="expert">Expert (+3)</button>
+    </div>
+
+    <section class="card" aria-live="polite">
+      <!-- Empty / Welcome state -->
+      <div id="welcome-state" class="welcome-state">
+        <p class="welcome-title">Ready to play?</p>
+        <p class="welcome-subtitle">Tap <strong>Answer question</strong> to get a random card with its difficulty and points.</p>
+      </div>
+
+      <!-- Question state -->
+      <div id="question-state" class="question-state hidden">
+        <div class="meta-row">
+          <span id="difficulty-badge" class="diff-badge">Easy</span>
+          <span id="points-badge" class="points-badge">+0 points</span>
+        </div>
+
+        <h1 id="question-text" class="question-text"></h1>
+
+        <button type="button" id="show-answer-btn" class="btn btn-secondary btn-lg full-width">
+          Show answer
+        </button>
+
+        <div id="answer-box" class="answer-box hidden">
+          <div id="answer-label" class="answer-label">Correct answer</div>
+          <ul id="answer-list" class="answer-list"></ul>
+        </div>
+      </div>
+
+      <!-- Deck finished notice -->
+      <div id="empty-notice" class="empty-notice hidden">
+        <p>All questions in this category have been used! Deck reshuffled.</p>
+      </div>
+    </section>
+
+    <div class="bottom-action">
+      <button type="button" id="answer-question-btn" class="btn btn-primary btn-xl full-width">
+        Answer question
+      </button>
+    </div>
+  </main>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
